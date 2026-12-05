@@ -152,8 +152,8 @@
         "min_silk_clearance": 0.0,
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
-        "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.2,
+        "min_through_hole_diameter": 0.2,
+        "min_track_width": 0.15,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.5,
         "solder_mask_to_copper_clearance": 0.0,
@@ -527,7 +527,7 @@
   "pcbnew": {
     "last_paths": {
       "idf": "",
-      "netlist": "",
+      "netlist": "Aibot.kicad_sch.net",
       "plot": "",
       "specctra_dsn": "",
       "step": "",
@@ -662,13 +662,18 @@
       {
         "filename": "Aibot.kicad_sch",
         "name": "Aibot",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "7cfa939e-1e3b-421d-9899-a2545df0510e"
       }
     ],
-    "used_designators": "",
+    "used_designators": "J1",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "7cfa939e-1e3b-421d-9899-a2545df0510e",
+      "Aibot"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {
